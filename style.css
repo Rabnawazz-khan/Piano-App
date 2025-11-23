@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+}
+
+.container {
+  text-align: center;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 700px;
+}
+
+.title {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.controls button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #ffffff;
+}
+
+.controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.piano {
+  display: flex;
+  position: relative;
+  justify-content: center;
+}
+
+.key {
+  height: 200px;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: 0.2s ease;
+  user-select: none;
+}
+
+/* White Keys */
+.white {
+  width: 60px;
+  background: #ffffff;
+  border-radius: 0 0 8px 8px;
+  text-align: center;
+  padding-top: 160px;
+  font-size: 14px;
+}
+
+.white.active {
+  background: #d1d1d1;
+}
+
+/* Black Keys */
+.black {
+  width: 40px;
+  height: 130px;
+  background: #000;
+  position: absolute;
+  margin-left: -20px;
+  z-index: 2;
+  border-radius: 0 0 8px 8px;
+}
+
+.black.active {
+  background: #444;
+}
+
+.key:hover {
+  transform: translateY(2px);
+}
+
+/* 🔥 Responsive */
+@media (max-width: 600px) {
+  .white {
+    width: 45px;
+    padding-top: 140px;
+  }
+
+  .black {
+    width: 30px;
+    height: 110px;
+    margin-left: -15px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+}

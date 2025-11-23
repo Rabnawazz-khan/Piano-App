@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piano App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">🎹 Piano App</h1>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="recordBtn">⏺ Start Recording</button>
+      <button id="playBtn" disabled>▶ Play Recording</button>
+      <button id="clearBtn" disabled>❌ Clear Recording</button>
+    </div>
+
+    <!-- Piano Keys -->
+    <div class="piano">
+      <div class="key white" data-note="C" data-key="a">A</div>
+      <div class="key black" data-note="C#" data-key="w"></div>
+
+      <div class="key white" data-note="D" data-key="s">S</div>
+      <div class="key black" data-note="D#" data-key="e"></div>
+
+      <div class="key white" data-note="E" data-key="d">D</div>
+
+      <div class="key white" data-note="F" data-key="f">F</div>
+      <div class="key black" data-note="F#" data-key="t"></div>
+
+      <div class="key white" data-note="G" data-key="g">G</div>
+      <div class="key black" data-note="G#" data-key="y"></div>
+
+      <div class="key white" data-note="A" data-key="h">H</div>
+      <div class="key black" data-note="A#" data-key="u"></div>
+
+      <div class="key white" data-note="B" data-key="j">J</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
